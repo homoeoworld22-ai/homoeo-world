@@ -148,3 +148,76 @@ header{box-shadow:0 5px 24px rgba(18,59,99,.06)}
 
 /* Google reviews section */
 .google-reviews{background:#f5f9fd}.review-rating{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:2px 0 14px}.review-rating strong{font-size:34px;line-height:1;color:#193f68}.review-stars{font-size:18px;letter-spacing:2px;color:#e5a900}.review-count{font-size:13px;color:#617487;font-weight:700}.google-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:900px;margin:30px auto 0}.google-review-card{background:#fff;border:1px solid #dce7f0;border-radius:18px;padding:28px;box-shadow:0 12px 32px rgba(16,61,104,.07);display:flex;flex-direction:column;align-items:flex-start;min-height:220px}.google-review-top{display:flex;align-items:center;gap:10px;margin-bottom:18px}.google-g{font-size:25px;font-weight:800;font-family:Arial,sans-serif;color:#4285f4}.google-review-label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#617487;font-weight:800}.google-review-card h3{font-size:20px;color:#19344c;margin:0 0 8px}.google-review-card p{font-size:14px;line-height:1.7;color:#617487;margin:0 0 22px}.google-review-btn{margin-top:auto;text-decoration:none}.google-review-note{text-align:center;color:#617487;font-size:12px;line-height:1.6;max-width:760px;margin:18px auto 0}@media(max-width:680px){.google-review-grid{grid-template-columns:1fr;gap:14px}.google-review-card{padding:22px;min-height:0}}
+
+/* FINAL HOMOEO WORLD HEADER LOGO FIX */
+
+header {
+  overflow: visible !important;
+}
+
+header .navbar {
+  min-height: 120px !important;
+  height: auto !important;
+  overflow: visible !important;
+  align-items: center !important;
+}
+
+header .navbar .brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+header .navbar .brand img.brand-logo {
+  display: block !important;
+  width: 88px !important;
+  height: 88px !important;
+  min-width: 88px !important;
+  max-width: 88px !important;
+  min-height: 88px !important;
+  max-height: 88px !important;
+  flex: 0 0 88px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 0 !important;
+  clip-path: none !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+header .navbar .brand-name {
+  font-size: 30px;
+  line-height: 1.15;
+}
+
+header .navbar .brand-sub {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 720px) {
+  header .navbar {
+    min-height: 85px !important;
+  }
+
+  header .navbar .brand img.brand-logo {
+    width: 64px !important;
+    height: 64px !important;
+    min-width: 64px !important;
+    max-width: 64px !important;
+    min-height: 64px !important;
+    max-height: 64px !important;
+    flex-basis: 64px !important;
+  }
+
+  header .navbar .brand-name {
+    font-size: 21px;
+  }
+
+  header .navbar .brand-sub {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+}
