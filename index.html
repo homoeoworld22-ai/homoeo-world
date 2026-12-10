@@ -207,6 +207,162 @@
   </div>
 </section>
 
+<section class="conditions-section">
+  <div class="conditions-container">
+
+    <div class="conditions-heading">
+      <span class="section-eyebrow">OUR AREAS OF FOCUS</span>
+      <h2>Health Conditions We Address</h2>
+      <p>Explore the different areas of health and wellness covered in our consultations.</p>
+    </div>
+
+    <div class="conditions-list">
+      <a href="#thyroid" class="condition-pill">🦋 Thyroid Disorders</a>
+      <a href="#diabetes" class="condition-pill">🩸 Diabetes</a>
+      <a href="#psoriasis" class="condition-pill">🔴 Psoriasis</a>
+      <a href="#kidney" class="condition-pill">🫘 Kidney Disorders</a>
+      <a href="#gallbladder" class="condition-pill">Gallbladder Stones</a>
+      <a href="#neurological" class="condition-pill">🧠 Neurological Conditions</a>
+      <a href="#digestive" class="condition-pill">Digestive Disorders</a>
+      <a href="#respiratory" class="condition-pill">Respiratory Conditions</a>
+      <a href="#skin" class="condition-pill">Skin Conditions</a>
+
+      <button class="condition-pill more-pill" id="moreConditions" type="button">
+        + Explore More
+      </button>
+    </div>
+
+    <div class="extra-conditions" id="extraConditions" hidden>
+      <a href="#joint" class="condition-pill">Joint & Mobility Concerns</a>
+      <a href="#women" class="condition-pill">Women's Health</a>
+      <a href="#sleep" class="condition-pill">Sleep Concerns</a>
+      <a href="#stress" class="condition-pill">Stress & Wellness</a>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.conditions-section {
+  padding: 75px 24px;
+  background: #f5f9fd;
+  font-family: inherit;
+}
+
+.conditions-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.conditions-heading {
+  margin-bottom: 30px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  color: #36856f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.conditions-heading h2 {
+  color: #173b63;
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.conditions-heading p {
+  color: #61758a;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.conditions-list,
+.extra-conditions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.condition-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 1px solid #c9dcec;
+  border-radius: 50px;
+  background: #fff;
+  color: #234c73;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.condition-pill:hover {
+  background: #e4f0fa;
+  border-color: #8bb8d9;
+  color: #174d7a;
+  transform: translateY(-2px);
+}
+
+.more-pill {
+  background: #e4f0fa;
+  border-color: #a9c9e3;
+  font-weight: 600;
+}
+
+.extra-conditions {
+  margin-top: 12px;
+}
+
+.extra-conditions[hidden] {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .conditions-section {
+    padding: 50px 18px;
+  }
+
+  .conditions-list,
+  .extra-conditions {
+    gap: 9px;
+  }
+
+  .condition-pill {
+    min-height: 42px;
+    padding: 9px 15px;
+    font-size: 13px;
+    white-space: normal;
+  }
+}
+</style>
+
+<script>
+(function () {
+  const button = document.getElementById("moreConditions");
+  const extra = document.getElementById("extraConditions");
+
+  if (!button || !extra) return;
+
+  button.addEventListener("click", function () {
+    const expanded = !extra.hidden;
+    extra.hidden = expanded;
+    button.textContent = expanded
+      ? "+ Explore More"
+      : "− Show Less";
+  });
+})();
+</script>
 <!-- APPOINTMENT CTA -->
 <section class="section doctor-booking-cta" aria-labelledby="doctor-booking-title">
   <div class="wrap">
