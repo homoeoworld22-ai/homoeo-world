@@ -221,3 +221,131 @@ header .navbar .brand-sub {
     letter-spacing: 1px;
   }
 }
+
+/* HOMOEO WORLD - LEGACY HIGHLIGHTS */
+
+.legacy-highlights {
+  background: #f2f7fc;
+  padding: 85px 20px;
+  text-align: center;
+}
+
+.legacy-heading {
+  max-width: 720px;
+  margin: 0 auto 42px;
+}
+
+.legacy-eyebrow {
+  display: inline-block;
+  color: #2870b5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.legacy-heading h2 {
+  color: #173f68;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 44px);
+  margin: 0 0 16px;
+}
+
+.legacy-heading p {
+  color: #52677c;
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.legacy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.legacy-card {
+  background: #ffffff;
+  border: 1px solid #dce8f4;
+  border-radius: 18px;
+  padding: 42px 30px;
+  box-shadow: 0 8px 28px rgba(27, 72, 112, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.legacy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(27, 72, 112, 0.11);
+}
+
+.legacy-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eaf3fc;
+  color: #2468a6;
+  font-size: 24px;
+  margin: 0 auto 20px;
+}
+
+.legacy-number {
+  display: block;
+  color: #1d5f9e;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.legacy-card h3 {
+  color: #173f68;
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+
+.legacy-card p {
+  color: #607286;
+  font-size: 15px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.legacy-footer {
+  margin-top: 32px;
+}
+
+.legacy-footer p {
+  color: #315a7e;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+.legacy-footer span {
+  color: #3684c5;
+  margin: 0 8px;
+}
+
+@media (max-width: 650px) {
+  .legacy-highlights {
+    padding: 60px 18px;
+  }
+
+  .legacy-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .legacy-card {
+    padding: 34px 22px;
+  }
+
+  .legacy-footer p {
+    font-size: 13px;
+  }
+}
